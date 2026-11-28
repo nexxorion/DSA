@@ -1,7 +1,7 @@
 class MyArray {
     constructor(){
         this.length = 0;
-        this.data = {}
+        this.data = {};
 
     }
 
@@ -9,11 +9,15 @@ class MyArray {
 
 push(item){
     this.data[this.length]= item ;
-    console.log("--------", this.data);
-
+    this.length ++ ;
+return this.length;
 }
     }
 
 
-const myNewAarray = new MyArray();
-console.log(myNewAarray.push('Iphone'))
+const myNewArray = new MyArray();
+myNewArray.push("Iphone");
+myNewArray.push("Vertu");
+myNewArray.push("Samsung");
+
+console.log(myNewArray);
