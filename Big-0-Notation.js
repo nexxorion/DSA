@@ -13,3 +13,10 @@ function twoSumBruteForce(nums, target) {
   }
   return [];
 }
+// Explaining little bit about this program..........
+/*
+Time Complexity — $O(n^2)$: The outer loop runs $n$ times and the inner loop runs up to $n - 1$ times,
+ resulting in roughly $\frac{n(n - 1)}{2}$ comparisons. Doubling n roughly quadruples execution time.
+ Space Complexity — $O(1)$: Only loop counters and constant variables are allocated.
+*/
+
