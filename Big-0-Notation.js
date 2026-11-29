@@ -22,7 +22,8 @@ Time Complexity — $O(n^2)$: The outer loop runs $n$ times and the inner loop r
 
 
 
-
+/*Solution 2: Hash Map / Map Lookup
+Store each visited number and its index in a Map while checking if its complement (target - current) has already been seen.*/
 
 function twoSumOptimal(nums, target) {
   const seen = new Map(); // value -> index
