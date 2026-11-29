@@ -20,3 +20,22 @@ Time Complexity — $O(n^2)$: The outer loop runs $n$ times and the inner loop r
  Space Complexity — $O(1)$: Only loop counters and constant variables are allocated.
 */
 
+
+
+
+
+function twoSumOptimal(nums, target) {
+  const seen = new Map(); // value -> index
+
+  for (let i = 0; i < nums.length; i++) {
+    const complement = target - nums[i];
+
+    if (seen.has(complement)) {
+      return [seen.get(complement), i];
+    }
+
+    seen.set(nums[i], i);
+  }
+
+  return [];
+}
