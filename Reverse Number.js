@@ -7,5 +7,9 @@ while(num>0){
     num = Math.floor(num/10);
 
 }
-
 console.log(reverse)
+
+// Explanation OF My Code :
+// Modulus (%) to extract the last digit.
+// Multiplication to shift digits.
+// Math.floor() to remove the last digit.
