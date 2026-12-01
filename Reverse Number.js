@@ -18,8 +18,8 @@ console.log(reverse)
 
 // USING FOR LOOP :
 
-const numb = 12345;
-const reversed = 0;
+let numb = 12345;
+let reversed = 0;
 
 for (; numb > 0; numb = Math.floor(numb / 10)) {
     let lastDigit = numb % 10;
