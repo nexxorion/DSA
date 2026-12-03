@@ -11,8 +11,8 @@
 let a =12
 let b=18
 
-    while(b!==0){
-        let reminder =a%b;
+    while(b!==0){                  //12 % 18 = 12 (18 goes into 12 zero times, 12 is left over)
+        let reminder =a%b;      // Shift `b` into `a` so we now work with the smaller number  Example : `a` becomes 18
         a=b;
         b=reminder;
     }
