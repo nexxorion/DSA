@@ -13,7 +13,7 @@ let b=18
 
     while(b!==0){                  //12 % 18 = 12 (18 goes into 12 zero times, 12 is left over)
         let reminder =a%b;      // Shift `b` into `a` so we now work with the smaller number  Example : `a` becomes 18
-        a=b;
+        a=b;                     // // Put the remainder into `b` for the next division check  Example : `b` becomes 12
         b=reminder;
     }
 
