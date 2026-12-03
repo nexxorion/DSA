@@ -1,3 +1,11 @@
+// ==========================================
+// PROBLEM: Find GCD (Greatest Common Divisor) / HCF of two numbers [Higher common factor]
+
+// ALGORITHM: Euclidean Algorithm (using modulo / remainder)
+// ==========================================
+
+
+
 let a =12
 let b=18
 
