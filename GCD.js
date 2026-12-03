@@ -5,7 +5,9 @@
 // ==========================================
 
 
-
+// Step 1: Take two input numbers.
+// Note: There is a small spelling typo in the variable name `reminder` I took this from my side only 
+// (in English, `remainder` is the leftover after division). It still works fine in JS!
 let a =12
 let b=18
 
