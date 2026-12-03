@@ -16,5 +16,10 @@ let b=18
         a=b;                     // // Put the remainder into `b` for the next division check  Example : `b` becomes 12
         b=reminder;
     }
-
+                                 // Step 3: When `b` hits 0, loop stops and `a` holds the GCD.
     console.log("GCD IS:",a);    // OUTPUT : GCD IS: 6
+
+
+     // Time & Space Complexity:
+     // Time Complexity: $O(\log(\min(a, b)))$ — very fast because the numbers shrink quickly with each remainder step.
+     // Space Complexity: $O(1)$ — uses only a few variables (a, b, reminder), no extra arrays or recursion stack
