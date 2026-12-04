@@ -25,10 +25,10 @@
 
 let x =12
 let y = 18 
-
+// Working copies so `x` and `y` remain unchanged for the LCM calculation
 let a = x
 let b = y
-
+// Euclidean Algorithm: loop until remainder (`b`) becomes 0
     while( b!==0){
         let rem = a%b;
         a=b;
