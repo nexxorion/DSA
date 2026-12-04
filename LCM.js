@@ -30,9 +30,9 @@ let a = x
 let b = y
 // Euclidean Algorithm: loop until remainder (`b`) becomes 0
     while( b!==0){
-        let rem = a%b;
-        a=b;
-        b=rem;
+        let rem = a%b; // Remainder of dividing `a` by `b`
+        a=b; // Shift divisor into dividend position
+        b=rem;  // Shift remainder into divisor position
     }
     let gcd =a
     let lcm = (x*y)/gcd;
