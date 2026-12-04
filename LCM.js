@@ -34,7 +34,10 @@ let b = y
         a=b; // Shift divisor into dividend position
         b=rem;  // Shift remainder into divisor position
     }
+
+    // When `b === 0`, `a` holds the Greatest Common Divisor (GCD)
     let gcd =a
+    // Compute LCM using the GCD relationship
     let lcm = (x*y)/gcd;
 
     console.log("LCM IS : ", lcm);
