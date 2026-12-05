@@ -21,13 +21,14 @@ Theory ::
 // solution :
 
 function printNumber(n){
+     // Base Case: stop recursion when `n` reaches 0
     if (n==0){
         return
     }
-    printNumber(n-1)
-    console.log(n)
+    printNumber(n-1)      // Recursive Call: pause current execution and solve for `n - 1` first
+    console.log(n)       // Backtracking / Unwinding Step: runs only after `printNumber(n - 1)` returns
     }
-    printNumber(7)
+    printNumber(7)      // // Entry point: prints 1, 2, 3, 4, 5, 6, 7
 
 
     // Complexity 
