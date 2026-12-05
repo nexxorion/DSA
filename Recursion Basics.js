@@ -30,5 +30,6 @@ function printNumber(n){
     printNumber(7)
 
 
-    // Complexity :
-    
+    // Complexity 
+    // - Time:  O(n) — `n` recursive calls doing O(1) work each.
+    // - Space: O(n) — call stack depth grows linearly with `n`.
