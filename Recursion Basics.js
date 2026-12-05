@@ -18,7 +18,7 @@ Theory ::
      As frames pop off the stack in LIFO (Last-In, First-Out) order, `console.log(n)`
      executes from n = 1 up to n = 7.
 */
-
+// solution :
 
 function printNumber(n){
     if (n==0){
@@ -28,3 +28,7 @@ function printNumber(n){
     console.log(n)
     }
     printNumber(7)
+
+
+    // Complexity :
+    
