@@ -10,4 +10,6 @@ while(start<end){
     strArr[end]=temp
     start++
     end--
-}
+} 
+
+console.log(strArr.join(""))
