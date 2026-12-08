@@ -11,3 +11,5 @@ while(start < end){
     start++
     end--
 }
+
+console.log(arr);
