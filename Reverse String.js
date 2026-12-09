@@ -1,6 +1,13 @@
 // Problem : Reverse a String
-// Solution 
+// Solution : Two Pointerss Swap
 
+
+/*On each step:
+    1. Save the left letter in `temp` so we do not lose it during the swap.
+    2. Put the right letter into the left spot.
+    3. Put `temp` (the old left letter) into the right spot.
+    4. Move `start` forward (`+1`) and `end` backward (`-1`).
+*/
 
 
 let str = "Hello";
