@@ -11,14 +11,13 @@
 
 
 let str = "Hello";
-let strArr = str.split("")
+let strArr = str.split("")  // Converts "Hello" -> ['H', 'e', 'l', 'l', 'o']
 
-let start = 0;
-let end = strArr.length - 1;
-
+let start = 0;               // Left pointer starts at index 0let end = strArr.length - 1;
+let end = strArr.length - 1; // Right pointer starts at the last index (4)
+// Keep swapping until the left and right pointers meet or cross
 while(start<end){
-    let temp =strArr[start]
-    strArr[start]=strArr[end]
+let temp = strArr[start];      // Step 1: temporarily save left character    strArr[start]=strArr[end]
     strArr[end]=temp
     start++
     end--
