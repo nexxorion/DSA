@@ -21,4 +21,5 @@ while (start < end) {
   end--;   // Move right pointer toward the center
 }
 
+// Logs [4, 3, 2, 1]
 console.log(arr);
