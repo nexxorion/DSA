@@ -7,15 +7,18 @@
 
 let arr = [1,2,3,4,];
 let start = 0;               // Left pointer at the start of the arraylet end = arr.length-1
+let end = arr.length - 1;    // Right pointer at the end of the array
 
-while(start < end){
-    let temp = arr[start]
-    arr[start]=arr[end]
-    arr[end]=temp
+// Swap outer elements and move inward until pointers meet or cross
+
+while (start < end) {
+  let temp = arr[start];     // Step 1: hold left element temporarily
+  arr[start] = arr[end];     // Step 2: move right element to left index
+  arr[end] = temp;           // Step 3: move saved left element to right index
 
 
-    start++
-    end--
+  start++; // Move left pointer toward the center
+  end--;   // Move right pointer toward the center
 }
 
 console.log(arr);
