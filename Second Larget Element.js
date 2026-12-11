@@ -25,3 +25,7 @@ if (secondLargest === -Infinity) {
 } else {
   console.log("Second largest element:", secondLargest);
 }
+
+
+// Complexity :: 
+// - Time:  O(n) -> single pass through `n` elements
