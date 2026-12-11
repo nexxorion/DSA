@@ -1,3 +1,8 @@
+// Problem : Find the Seccond Largest Number in Array
+// Solution : Single Pass Two Variable Tracking 
+
+
+
 let arr = [10, 5, 20, 8];
 
 let largest = -Infinity;
