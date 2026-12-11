@@ -27,5 +27,6 @@ if (secondLargest === -Infinity) {
 }
 
 
-// Complexity :: 
+// Complexity ::
 // - Time:  O(n) -> single pass through `n` elements
+// - Space: O(1) -> constant extra memory (`largest`, `secondLargest`, `i`).
