@@ -1,22 +1,19 @@
-let arr = [10, 5,20,8]
+let arr = [10, 5, 20, 8];
 
-let largest =-Infinity;
-let Secondlargest=-Infinity
+let largest = -Infinity;
+let secondLargest = -Infinity;
 
+for (let i = 0; i < arr.length; i++) {
+  if (arr[i] > largest) {
+    secondLargest = largest;
+    largest = arr[i];
+  } else if (arr[i] > secondLargest && arr[i] !== largest) {
+    secondLargest = arr[i];
+  }
+}
 
-    for(let i= onabort ; i<arr.length ; i++){
-        if(arr[i]>largest){
-            Secondlargest = largest;
-            largest=arr[i]
-        }
-        elseif( arr[i]>Secondlargest && arr [i] !== largest)
-        {
-            Secondlargest=arr[i];
-        }
-    }
-    if( Secondlargest=== -Infinity){
-        console.log("NO Second Largest Element in Array")
-    }
-    else{
-        console.log("Second Largest Element Found")
-    }
+if (secondLargest === -Infinity) {
+  console.log("No second largest element in array");
+} else {
+  console.log("Second largest element:", secondLargest);
+}
