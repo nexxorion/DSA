@@ -26,8 +26,8 @@ What is a `Set`?
 
 
 let arr = [ 1,2,3,4,5]
-let uniquearr = [...new Set(arr)]
-console.log(uniquearr);
+let uniquearr = [...new Set(arr)]  // O(n) -> allocates extra memory for the Set and the new array
+console.log(uniquearr);  // (5) [1, 2, 3, 4, 5]
 
 
 // Complexity :
