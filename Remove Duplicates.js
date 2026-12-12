@@ -16,12 +16,14 @@ What is a `Set`?
     2. `[... ]` (Spread Syntax):
        A `Set` is not a plain Array, so it doesn't have array methods like
        `.map()` or `.filter()`. Wrapping `new Set(arr)` in `[... ]` spreads its
-*      unique items out into a brand-new Array.
- *
- * Note on strict equality (`===`):
- * `Set` checks uniqueness using `SameValueZero` (very similar to `===`), so
- * numbers and strings are distinct (e.g., `1` and `"1"` are both kept).
- * Also note: `arr` itself is not modified; `uniquearr` is a new array. */
+      unique items out into a brand-new Array.
+ 
+  Note on strict equality (`===`):
+  `Set` checks uniqueness using `SameValueZero` (very similar to `===`), so
+  numbers and strings are distinct (e.g., `1` and `"1"` are both kept).
+  Also note: `arr` itself is not modified; `uniquearr` is a new array. */
+// Program :: ------------------------------------------------
+
 
 let arr = [ 1,2,3,4,5]
 let uniquearr = [...new Set(arr)]
