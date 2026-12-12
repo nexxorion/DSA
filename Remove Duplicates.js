@@ -28,3 +28,8 @@ What is a `Set`?
 let arr = [ 1,2,3,4,5]
 let uniquearr = [...new Set(arr)]
 console.log(uniquearr);
+
+
+// Complexity :
+// Time Complexity : O(n) -> visits each of the `n` elements once.
+// Space Complexity : O(n) -> allocates extra memory for the Set and the new array.
