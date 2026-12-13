@@ -37,6 +37,9 @@ console.log(uniquearr);  // (5) [1, 2, 3, 4, 5]
 
 
 // Second Program :
+//  Problem: Remove Duplicate Elements from an Array (Without Using `Set`)
+// Solution : Manual Seen-Check with `.includes()` and `.push()`
+
 let uniquearr = []
 
    for (let i=0 ; i<arr.length ; i++){
