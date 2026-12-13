@@ -41,6 +41,6 @@ let uniquearr = []
 
    for (let i=0 ; i<arr.length ; i++){
       if(!uniquearr.includes(arr[i])){
-
+            uniquearr.push(arr[i]);
       }
    }
