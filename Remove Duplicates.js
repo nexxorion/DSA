@@ -24,12 +24,23 @@ What is a `Set`?
   Also note: `arr` itself is not modified; `uniquearr` is a new array. */
 // Program :: ------------------------------------------------
 
-
+/* 
+First Program :
 let arr = [ 1,2,3,4,5]
 let uniquearr = [...new Set(arr)]  // O(n) -> allocates extra memory for the Set and the new array
 console.log(uniquearr);  // (5) [1, 2, 3, 4, 5]
 
-
+*/   
 // Complexity :
 // Time Complexity : O(n) -> visits each of the `n` elements once.
 // Space Complexity : O(n) -> allocates extra memory for the Set and the new array.
+
+
+// Second Program :
+let uniquearr = []
+
+   for (let i=0 ; i<arr.length ; i++){
+      if(!uniquearr.includes(arr[i])){
+
+      }
+   }
