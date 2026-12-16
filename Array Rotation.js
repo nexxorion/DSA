@@ -1,3 +1,7 @@
+// *Problem: Rotate an Array Right by `k` Steps (In-Place)
+// Solution : Reversal Algorithm + ES6 Destructuring Swap + Safe Modulo
+
+
 function reverse(arr, start, end) {
   while (start < end) {
     [arr[start], arr[end]] = [arr[end], arr[start]];
