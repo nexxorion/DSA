@@ -24,3 +24,7 @@ function rotateRight(arr, k) {
 }
 
 console.log(rotateRight([1, 2, 3, 4, 5], 2)); // [4, 5, 1, 2, 3]
+
+
+// Complexity :
+//  - Time:  O(n) -> linear scan/swaps across array length `n`.
